@@ -3,7 +3,7 @@
 This is a project to issue ERC20-based SUT tokens.
 Ownable and Pause features are included.
 
-Deployed Token: https://polygonscan.com/token/0x98965474ecbec2f532f1f780ee37b0b05f77ca55
+Deployed Token: https://bscscan.com/token/0x65ad553ef6b3cf0a9c25b2de5f7cb20070402a4a
 
 ## Pre Required
 

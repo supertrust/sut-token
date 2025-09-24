@@ -10,7 +10,7 @@ contract SuperTrust is ERC20, ERC20Pausable, Ownable {
     ERC20("SUPER TRUST", "SUT")
     Ownable(msg.sender)
   {
-    _mint(msg.sender, 238403732 * 10 ** decimals());
+    _mint(msg.sender, 2000000 * 10 ** decimals());
   }
 
   function pause() public onlyOwner {

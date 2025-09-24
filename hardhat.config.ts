@@ -25,6 +25,16 @@ const config: HardhatUserConfig = {
       chainId: 137,
       url: "https://polygon-rpc.com",
       accounts: [`${process.env.PRIVATE_KEY}`],
+    },
+    bscTestnet: {
+      chainId: 97,
+      url: "https://data-seed-prebsc-1-s1.binance.org:8545",
+      accounts: [`${process.env.PRIVATE_KEY}`],
+    },
+    bsc: {
+      chainId: 56,
+      url: "https://bsc-dataseed1.binance.org",
+      accounts: [`${process.env.PRIVATE_KEY}`],
     }
   },
   sourcify: {
